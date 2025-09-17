@@ -1,0 +1,18 @@
+Git Workflow
+
+1. Initialize git repository:
+   git init
+
+2. Add remote repository:
+   git remote add origin <https://github.com/Myles-O/myles.git>
+
+
+3. Stage all changes:
+   git add .
+
+4. Commit changes:
+   git commit -m "Added users list and email validation"
+
+5. Push changes to remote:
+   git branch -M main
+   git push -u origin main
